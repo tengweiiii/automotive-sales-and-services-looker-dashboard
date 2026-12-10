@@ -19,12 +19,14 @@ Create report with two pages as follows:
   ![Sales Dashboard Layout](/images/sales-dashboard-layout.png)
 
 - One page with 4 different charts to represent a Service dashboard- rename this page to **Service**. You may display the charts on this page as below:
-- 
+  
   ![Services Dashboard Layout](/images/services-dashboard-layout.png)
 
 Capture the following KPI metrics as visualizations:
 
-TASK 1: On the Sales dashboard, capture the following KPI metrics:
+### TASK 1
+
+On the **Sales dashboard**, capture the following KPI metrics:
 
 - In the first small rectangle (Panel 1), capture **Profit** (formatted to 1 decimal place in millions of US dollars)
 
@@ -34,9 +36,13 @@ TASK 1: On the Sales dashboard, capture the following KPI metrics:
 
 - In the fourth small rectangle (Panel 4), capture **Average quantity sold**
 
-TASK 2: On the Sales dashboard in the large rectangle (Panel 5), display **Profit by Dealer ID** as a column chart, sorted in ascending order.
+### TASK 2
 
-TASK 3: On the Service dashboard, capture the following KPI metrics as visualizations:
+On the **Sales dashboard** in the large rectangle (Panel 5), display **Profit by Dealer ID** as a column chart, sorted in ascending order.
+
+### TASK 3
+
+On the **Service dashboard**, capture the following KPI metrics as visualizations:
 
 - In the top left area (Panel 1), capture the **number of recalls per model of car** (as a column chart).
 
