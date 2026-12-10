@@ -14,9 +14,13 @@ You need to download this dataset (all files) and import them into your Google D
 
 Create report with two pages as follows:
 
-- One page with 5 different visuals to develop a Sales Dashboard. Rename page one as **Sales**. 
-  
-- One page with 4 different charts to represent a Service dashboard- rename this page to **Service**. 
+- One page with 5 different visuals to develop a Sales Dashboard. Rename page one as **Sales**. You may display the charts on this page as below:
+
+  ![Sales Dashboard Layout](/images/sales-dashboard-layout.png)
+
+- One page with 4 different charts to represent a Service dashboard- rename this page to **Service**. You may display the charts on this page as below:
+- 
+  ![Services Dashboard Layout](/images/services-dashboard-layout.png)
 
 Capture the following KPI metrics as visualizations:
 
