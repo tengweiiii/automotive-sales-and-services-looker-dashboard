@@ -54,4 +54,8 @@ On the **Service dashboard**, capture the following KPI metrics as visualization
 
 **NOTE**: Include suitable chart titles and labels for x and y axis.
 
+![Sales Dashboard](/images/sales-dashboard.png)
+
+![Services Dashboard](/images/services-dashboard.png)
+
 Access to my dashboard: https://datastudio.google.com/reporting/e31199a1-aee5-4081-983d-4f9c8021685d
